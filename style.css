@@ -1,0 +1,87 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  line-height: 1.6;
+}
+
+header, footer {
+  text-align: center;
+  padding: 3em 1em;
+  background-color: #111;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.3em;
+  color: #00ffff;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 2em;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 1em;
+  border-left: 5px solid #00ffff;
+  padding-left: 0.5em;
+}
+
+.card {
+  background-color: #1e1e1e;
+  padding: 1.5em;
+  border-radius: 12px;
+  margin-bottom: 1.5em;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 255, 255, 0.2);
+}
+
+a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Animações */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in {
+  animation: fade 1s ease-out forwards;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

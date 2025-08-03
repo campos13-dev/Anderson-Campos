@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Seu Nome</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="fade-in">
+    <h1>Anderson Campos</h1>
+    <p>Desenvolvedor Web • Criador de Sites Profissionais</p>
+  </header>
+
+  <main>
+    <section id="projetos" class="fade-in-up">
+      <h2>Projetos</h2>
+
+      <div class="projeto card">
+        <h3>Site de Empresa</h3>
+        <p>Site institucional moderno e responsivo feito com HTML, CSS e JavaScript. Ideal para pequenas empresas apresentarem seus serviços.</p>
+        <a href="https://seulink.com" target="_blank">Ver Projeto 💼</a>
+      </div>
+
+      <div class="projeto card">
+        <h3>Site Responsivo</h3>
+        <p>Site que se adapta a qualquer tela, feito com HTML, CSS e JS.</p>
+        <a href="https://seulink.com" target="_blank">Ver Projeto 📱</a>
+      </div>
+    </section>
+
+    <section id="contato" class="fade-in-up">
+      <h2>Contato</h2>
+      <p>📧 <a href="mailto:gomescamposanderson62@gmail.com">gomescamposanderson62@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Anderson Campos </p>
+  </footer>
+
+  <script>
+    // Fade in ao rolar
+    const elements = document.querySelectorAll('.fade-in-up');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    });
+    elements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
